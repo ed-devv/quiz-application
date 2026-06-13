@@ -130,7 +130,7 @@ export const submitQuiz = async (studentId, answers, violations, questions) => {
   try {
     // Update all submissions to released: true
     await db.submissions.toCollection().modify({ released: true });
-    console.log('✅ All scores released');
+    console.log('All scores released');
     return true;
   } catch (error) {
     console.error('Error releasing scores:', error);
